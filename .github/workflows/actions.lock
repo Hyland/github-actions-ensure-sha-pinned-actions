@@ -8,7 +8,7 @@ workflows:
     '.github/workflows/test.yml':
         - 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1'
         - 'actions/setup-python@v7.1.0'
-        - 'alfresco/alfresco-build-tools@v19.16.0'
+        - 'alfresco/alfresco-build-tools@v19.18.0'
 dependencies:
     'actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9':
         ref: 'v6.1.0'
@@ -30,23 +30,23 @@ dependencies:
         commit: 'sha1-6d4fd22b20465ccc0f7354476588e8df7c9ca0e0'
         owner_id: 44036562
         repo_id: 192625525
-    'alfresco/alfresco-build-tools@v19.16.0':
-        ref: 'v19.16.0'
-        commit: 'sha1-16298278308f674c76542d61658da190e975e31c'
+    'alfresco/alfresco-build-tools@v19.18.0':
+        ref: 'v19.18.0'
+        commit: 'sha1-ad8cc4176bd3bb67d9dac15a6525a242ad1350ff'
         owner_id: 391127
         repo_id: 322607229
         uses:
             - 'actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9'
             - 'actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0'
-            - 'astral-sh/setup-uv@68559e99cc807c1eb7e9238fd43a15bba460eec2'
-            - 'iarekylew00t/verified-bot-commit@1ee4374942e5c5f814e9b3121d766cbe45cea360'
-    'astral-sh/setup-uv@68559e99cc807c1eb7e9238fd43a15bba460eec2':
-        ref: 'v10.3.3'
-        commit: 'sha1-68559e99cc807c1eb7e9238fd43a15bba460eec2'
+            - 'astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d'
+            - 'iarekylew00t/verified-bot-commit@3a1e72c2443cce5574f76a9b2bb36e355d667743'
+    'astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d':
+        ref: 'v10.4.0'
+        commit: 'sha1-1db35dd8eee11c5894872e0b383ae6c406cf738d'
         owner_id: 115962839
         repo_id: 846733598
-    'iarekylew00t/verified-bot-commit@1ee4374942e5c5f814e9b3121d766cbe45cea360':
-        ref: 'v2.3.6'
-        commit: 'sha1-1ee4374942e5c5f814e9b3121d766cbe45cea360'
+    'iarekylew00t/verified-bot-commit@3a1e72c2443cce5574f76a9b2bb36e355d667743':
+        ref: 'v2.3.7'
+        commit: 'sha1-3a1e72c2443cce5574f76a9b2bb36e355d667743'
         owner_id: 1072572
         repo_id: 851264189
