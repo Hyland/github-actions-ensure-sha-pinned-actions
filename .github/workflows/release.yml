@@ -21,7 +21,7 @@ permissions:
 jobs:
   release:
     if: github.event.pull_request.merged == true || github.event_name == 'workflow_dispatch'
-    uses: Alfresco/alfresco-build-tools/.github/workflows/reusable-release.yml@ad8cc4176bd3bb67d9dac15a6525a242ad1350ff # v19.18.0
+    uses: Alfresco/alfresco-build-tools/.github/workflows/reusable-release.yml@b61c27f89f3cd6c26cf37bec6d13e9bd8c913398 # v19.21.0
     with:
       release_type_override: ${{ inputs.release_type }}
     secrets:
