@@ -8,7 +8,7 @@ workflows:
     '.github/workflows/test.yml':
         - 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1'
         - 'actions/setup-python@v7.1.0'
-        - 'alfresco/alfresco-build-tools@v19.21.0'
+        - 'alfresco/alfresco-build-tools@v19.26.1'
 dependencies:
     'actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9':
         ref: 'v6.1.0'
@@ -30,9 +30,9 @@ dependencies:
         commit: 'sha1-6d4fd22b20465ccc0f7354476588e8df7c9ca0e0'
         owner_id: 44036562
         repo_id: 192625525
-    'alfresco/alfresco-build-tools@v19.21.0':
-        ref: 'v19.21.0'
-        commit: 'sha1-b61c27f89f3cd6c26cf37bec6d13e9bd8c913398'
+    'alfresco/alfresco-build-tools@v19.26.1':
+        ref: 'v19.26.1'
+        commit: 'sha1-7b5aba692f58d0f2f348b055e248a586a96fcdae'
         owner_id: 391127
         repo_id: 322607229
         uses:
