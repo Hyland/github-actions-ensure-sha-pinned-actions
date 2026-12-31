@@ -38,7 +38,7 @@ repos:
       - id: pyupgrade
         args: [--py310-plus]
   - repo: https://github.com/hhatto/autopep8
-    rev: 4046ad49e25b7fa1db275bf66b1b7d60600ac391 # frozen: v2.3.2
+    rev: 9c778a6fd1eab33972f7859a7a7efe79c422334a # frozen: v2.4.0
     hooks:
       - id: autopep8
   - repo: https://github.com/PyCQA/flake8
